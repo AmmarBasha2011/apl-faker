@@ -1,18 +1,19 @@
 {
-  "name": "faker",
-  "version": "1.0.0",
-  "title": "مكتبة faker للغة APL",
-  "description": "كلمات عربية للغة APL تلف faker.",
-  "entry": "faker_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "faker"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "faker"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-faker"
+ "name": "faker",
+ "version": "1.0.0",
+ "title": "مكتبة faker للغة APL",
+ "description": "كلمات عربية للغة APL تلف faker.",
+ "entry": "faker_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "faker"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "faker"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-faker",
+ "package": "Faker"
 }
